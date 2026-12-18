@@ -23,10 +23,25 @@ token cost flat instead of growing forever). That session does this:
 7. Verify visually: convert to PDF with
    `/mnt/skills/public/docx/scripts/office/soffice.py`, render with
    `pdftoppm`, and Read at least the cover page and each option's first page.
-8. Append the three new topics to `topics_used.md` (same one-line format,
-   below the `<!-- APPEND NEW WEEKS BELOW -->` marker), commit, and push.
+8. Copy the .docx into `archive/` (e.g. `archive/2026-12-24.docx`) so there's
+   one durable place to browse every past week's scripts — `.gitignore` has a
+   specific exception for this folder even though `*.docx` is ignored
+   elsewhere in the repo. Append the three new topics to `topics_used.md`
+   (same one-line format, below the `<!-- APPEND NEW WEEKS BELOW -->`
+   marker), `git add` both, commit, and push.
 9. Send the .docx to the user with `SendUserFile` (status: "proactive"),
    caption naming the three topics, then a short confirmation message.
+
+## Where to find things
+
+- **This week's file**: sent into that week's own (fresh) session — check
+  your Claude Code sessions list on Thursday evening / Friday morning, or a
+  push notification if you have those enabled.
+- **Every past week's file**: `bni-education-moments/archive/` on the
+  `claude/bni-education-web-agent-mehow8` branch — browse or download
+  directly from GitHub, no need to dig through old sessions.
+- **Just the list of topics covered** (titles only, no script text):
+  `bni-education-moments/topics_used.md` on the same branch.
 
 ## Why this exists
 

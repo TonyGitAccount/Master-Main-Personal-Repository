@@ -1,3 +1,4 @@
 node_modules/
 *.docx
 *.pdf
+!bni-education-moments/archive/*.docx
