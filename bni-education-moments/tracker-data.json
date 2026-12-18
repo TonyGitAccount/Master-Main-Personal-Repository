@@ -1,0 +1,660 @@
+[
+ {
+  "id": "n01",
+  "number": 1,
+  "title": "Using AI to prep for a BNI 1-to-1",
+  "date": "Sep 2026 · your original sample",
+  "context": "Prompts to use AI as a role-play partner for referral triggers, from both sides of a 1-to-1.",
+  "group": "original",
+  "body": null
+ },
+ {
+  "id": "n02",
+  "number": 2,
+  "title": "Lifelong Learning as a BNI core value",
+  "date": "Sep 2026 · your original sample",
+  "context": "Why staying curious and learning a little every week builds the confidence that drives referrals.",
+  "group": "original",
+  "body": null
+ },
+ {
+  "id": "n03",
+  "number": 3,
+  "title": "Your BNI Connect Profile / GAINS bio",
+  "date": "Sep 2026 · your original sample",
+  "context": "Treats an empty BNI Connect profile like handing out a blank business card to 300,000 members.",
+  "group": "original",
+  "body": null
+ },
+ {
+  "id": "n04",
+  "number": 4,
+  "title": "Ban “anyone/someone/everyone”",
+  "date": "Sep 2026 · your original sample",
+  "context": "Specific requests beat vague ones, because the brain can't search its mental rolodex for “anyone.”",
+  "group": "original",
+  "body": null
+ },
+ {
+  "id": "n05",
+  "number": 5,
+  "title": "How to Give a Referral That Actually Converts",
+  "date": "Sep 2026 · your original sample",
+  "context": "Name, need, and why-now — plus making a warm, double opt-in introduction instead of a cold “call this person.”",
+  "group": "original",
+  "body": null
+ },
+ {
+  "id": "n06",
+  "number": 6,
+  "title": "The Reciprocity Effect",
+  "date": "2026-09-18",
+  "context": "Givers Gain backed by reciprocity psychology and fresh research on warm-introduction conversion.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n07",
+  "number": 7,
+  "title": "The Referral Isn't Done When You Hand It Off",
+  "date": "2026-09-18",
+  "context": "Following up after a referral protects your own reputation, not just the relationship.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n08",
+  "number": 8,
+  "title": "Turn Your Testimonials Into Referral Currency",
+  "date": "2026-09-18",
+  "context": "A testimonial is credibility in someone else's voice — how to ask for and give one well.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n09",
+  "number": 9,
+  "title": "Your Best Referral Might Come From Someone You Barely Know",
+  "date": "2026-09-24",
+  "context": "Granovetter's “strength of weak ties” research, applied to who you build 1-to-1s with.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n10",
+  "number": 10,
+  "title": "Give Them Something to Repeat",
+  "date": "2026-09-24",
+  "context": "Building a short, repeatable memory-hook phrase into your weekly presentation's close.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n11",
+  "number": 11,
+  "title": "The Fifteen Minutes Before the Meeting Starts",
+  "date": "2026-09-24",
+  "context": "Using open networking with intention instead of as filler before the “real” meeting.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n12",
+  "number": 12,
+  "title": "The 24-Hour Window",
+  "date": "2026-10-01",
+  "context": "Research on the golden window for following up on a referral before it goes cold.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n13",
+  "number": 13,
+  "title": "Tell One Story, Not Ten Reasons",
+  "date": "2026-10-01",
+  "context": "Why one specific client story is 22x more memorable than a general description.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n14",
+  "number": 14,
+  "title": "How to Ask for a Referral Without the Awkward Silence",
+  "date": "2026-10-01",
+  "context": "Three exact phrasings for asking directly instead of “let me know if you hear of anyone.”",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n15",
+  "number": 15,
+  "title": "Visitors Are Your Chapter's Growth Engine",
+  "date": "2026-10-08",
+  "context": "Inviting and hosting visitors well, timed to a push on chapter growth.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n16",
+  "number": 16,
+  "title": "Three Conversations, Not Thirty Business Cards",
+  "date": "2026-10-08",
+  "context": "Quality over quantity at outside networking events, with a 3-part test for “meaningful.”",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n17",
+  "number": 17,
+  "title": "The Thank-You That Actually Builds Trust",
+  "date": "2026-10-08",
+  "context": "Specific gratitude for a referral builds more trust than a generic “thanks.”",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n18",
+  "number": 18,
+  "title": "The Narrower You Are, the Easier You Are to Refer",
+  "date": "2026-10-15",
+  "context": "Niche positioning vs. generalist positioning, backed by specialist referral-conversion data.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n19",
+  "number": 19,
+  "title": "Say It Back to Earn It",
+  "date": "2026-10-15",
+  "context": "Paraphrasing what you heard is the fastest way to build trust in a 1-to-1.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n20",
+  "number": 20,
+  "title": "Train Your Brain to Notice Referrals",
+  "date": "2026-10-15",
+  "context": "The reticular activating system — why specific asks prime your brain to notice opportunities.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n21",
+  "number": 21,
+  "title": "Power Teams — Your Built-In Referral Engine",
+  "date": "2026-10-22",
+  "context": "Deliberately teaming up with complementary professions instead of hoping referrals happen by accident.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n22",
+  "number": 22,
+  "title": "Your Online Reviews Are Doing Networking While You Sleep",
+  "date": "2026-10-22",
+  "context": "Review-count research: your reviews are the second half of every referral a member gives you.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n23",
+  "number": 23,
+  "title": "Consistency Beats Occasional Brilliance",
+  "date": "2026-10-22",
+  "context": "Habit-formation research on why steady weekly networking beats bursts of effort.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n24",
+  "number": 24,
+  "title": "Make a Fuss Out Loud",
+  "date": "2026-10-29",
+  "context": "The power of public recognition — calling out specific good behavior where others can hear it.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n25",
+  "number": 25,
+  "title": "The Handshake Study",
+  "date": "2026-10-29",
+  "context": "First-impression body-language research: grip, eye contact, and posture in the first seven seconds.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n26",
+  "number": 26,
+  "title": "Track It or Lose It",
+  "date": "2026-10-29",
+  "context": "A simple five-field referral log so nothing falls through the cracks.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n27",
+  "number": 27,
+  "title": "Ask One More Question",
+  "date": "2026-11-05",
+  "context": "Harvard research (Alison Wood Brooks) linking follow-up questions to likability and close rate.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n28",
+  "number": 28,
+  "title": "Plant Seeds for Q1",
+  "date": "2026-11-05",
+  "context": "A year-end momentum push grounded in BNI's own goal-review guidance.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n29",
+  "number": 29,
+  "title": "You're More Likable Than You Think — The Liking Gap",
+  "date": "2026-11-05",
+  "context": "Research on why we underestimate how much a new connection liked us, and why that stops follow-up.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n30",
+  "number": 30,
+  "title": "Skip the Small Talk — Go One Level Deeper",
+  "date": "2026-11-12",
+  "context": "Epley's research: deep conversations with strangers beat small talk on enjoyment and connection.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n31",
+  "number": 31,
+  "title": "Recovering From a Referral That Didn't Convert",
+  "date": "2026-11-12",
+  "context": "A non-defensive way to handle referrals that quietly fizzle instead of going silent.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n32",
+  "number": 32,
+  "title": "The Pratfall Effect",
+  "date": "2026-11-12",
+  "context": "A small, honest imperfection makes a competent person more likable than someone flawlessly polished.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n33",
+  "number": 33,
+  "title": "Map Your Referral Pipeline",
+  "date": "2026-11-19",
+  "context": "Upstream and downstream partners — treating referrals as a pipeline, not one-off moments.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n34",
+  "number": 34,
+  "title": "The Small Yes",
+  "date": "2026-11-19",
+  "context": "Classic commitment-and-consistency (foot-in-the-door) research, applied to warming up new relationships.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n35",
+  "number": 35,
+  "title": "Three Jobs in Sixty Seconds",
+  "date": "2026-11-19",
+  "context": "A remind / teach / ask structure to get more out of the weekly presentation slot.",
+  "group": "weekly",
+  "body": null
+ },
+ {
+  "id": "n36",
+  "number": 36,
+  "title": "The Giver's Advantage — Why Giving Is Contagious",
+  "date": "2026-11-26",
+  "context": "Adam Grant's giver/matcher/taker research, including that giving spreads through a room.",
+  "group": "weekly",
+  "body": [
+   "Good morning, everyone.",
+   "I want to tell you about research that puts some real weight behind something we say in this room every week: Givers Gain.",
+   "Organizational psychologist Adam Grant spent years studying how people operate in networks, and he found that most people fall into one of three styles: givers, who help without keeping score; matchers, who help in rough proportion to what they get back; and takers, who try to get more than they give.",
+   "Here's what's interesting: in most workplaces, people default to being matchers — a little cautious, a little guarded, waiting to see what the other person does first. But outside of work, in our personal lives, most of us naturally act like givers. We help family and friends without running a mental ledger.",
+   "So here's the real question for this room: which version of you shows up here?",
+   "Here's a finding that I think matters even more: giving is contagious. When people consistently see somebody give — help without an immediate payback — it actually shifts how the people around them behave. One generous member doesn't just help the people they directly give to. They nudge the whole room's norm a little further toward giving.",
+   "And here's the flip side, which is worth hearing too: researchers also studied what happens to people who opt out of networking altogether — people who avoid it because it feels transactional or uncomfortable. Over time, their networks didn't stay the same. They shrank. Opting out doesn't protect you from the awkwardness of networking. It just slowly costs you the network.",
+   "So here's what this means for us. Givers Gain isn't just a nice phrase we say. It's describing an actual, measurable dynamic — and the version of it that works best isn't cautious matching. It's genuinely giving first, consistently, even when you don't know exactly what comes back, or when.",
+   {
+    "cta": [
+     "So here's your challenge this week: find one place where you've been matching",
+     "instead of giving, and give first instead, without keeping score."
+    ]
+   },
+   "Because the giving you do here doesn't just help one person.",
+   {
+    "bold": "It shifts what the whole room does next."
+   },
+   "Thank you."
+  ]
+ },
+ {
+  "id": "n37",
+  "number": 37,
+  "title": "End Every 1-to-1 With One Question",
+  "date": "2026-11-26",
+  "context": "Closing every 1-to-1 with “who should I listen for this week?” turns chat into an assignment.",
+  "group": "weekly",
+  "body": [
+   "Good morning.",
+   "I want to give you one small habit that could change how useful every single one of your 1-to-1s is, starting with your very next one.",
+   "End it with this exact question: “Who should I listen for this week?”",
+   "That's it. That's the whole habit.",
+   "Here's why this one question matters more than it seems like it should. A lot of 1-to-1s end a little vaguely. We run out of time, we've covered what we came to cover, and we wrap up with something like “great talking, let's do this again.” It's friendly. It's also forgettable, because neither person walks away with anything specific to act on.",
+   "“Who should I listen for this week?” does something different. It forces a specific answer, right there in the moment, while you both still have each other's full attention. Not “keep me in mind” — an actual name, situation, or trigger phrase you can carry into the rest of your week.",
+   "And here's the part that makes it even more useful: it works in both directions, if you ask it and then answer it yourself. “Who should I listen for this week? And here's who you should listen for from me.” Now you're both leaving with a specific assignment, not just a pleasant conversation.",
+   "Think about the difference a month from now. Twelve 1-to-1s that ended with “good chat, let's do this again” blur together. Twelve 1-to-1s that each ended with one specific thing to listen for — that's twelve concrete chances for a referral that might not have happened otherwise.",
+   "So here's what I want you to do: before your next 1-to-1 ends, no matter how the conversation went, ask it. “Who should I listen for this week?” And be ready to answer it yourself too.",
+   {
+    "cta": [
+     "So here's your challenge this week: use this exact closing question",
+     "in every 1-to-1 you have, and see what it changes."
+    ]
+   },
+   "Because a 1-to-1 that ends with a feeling is nice.",
+   {
+    "bold": "A 1-to-1 that ends with a specific assignment is the one that actually produces something."
+   },
+   "Thank you."
+  ]
+ },
+ {
+  "id": "n38",
+  "number": 38,
+  "title": "Reliability Is a Referral Strategy",
+  "date": "2026-11-26",
+  "context": "Follow-through on small commitments is the hidden foundation that makes people refer you.",
+  "group": "weekly",
+  "body": [
+   "Good morning, everyone.",
+   "I want to ask you something simple: when you commit to something in this room — a 1-to-1, a follow-up, showing up on time — what happens if you can't make it?",
+   "Here's why I'm asking. We talk a lot in this room about referrals, about pitches, about specificity. But there's something underneath all of that, that makes every single one of those things actually work: whether people believe you'll do what you said you'd do.",
+   "Think about it from the other side. If somebody refers you to their client, they're not just vouching for your skill. They're vouching that you'll show up, follow through, and do what you said. That's a bet they're making on your reliability, not just your talent.",
+   "And reliability isn't built in the big moments. It's built in the small ones — the 1-to-1 you don't cancel last minute, the follow-up message you actually send by the day you said you would, the meeting you show up to on time instead of walking in during announcements.",
+   "Here's what's easy to miss: every time you flake on something small — reschedule a 1-to-1 twice, forget to follow up when you said you would — you're not just inconveniencing one person. You're quietly teaching this room something about whether they can count on you. And the room remembers that far longer than it remembers your sixty-second presentation from three weeks ago.",
+   "The good news is, this is completely within your control, starting today. You don't need to be more talented to be more reliable. You just need to follow through on what you already said you'd do.",
+   "So here's what I want you to do this week: look at your commitments — the 1-to-1s on your calendar, the follow-ups you promised — and do every single one of them exactly as you said you would. No rescheduling, no “I'll get to it eventually.”",
+   {
+    "cta": [
+     "So here's your challenge this week: pick one commitment you've been putting off,",
+     "and follow through on it before the week is out."
+    ]
+   },
+   "Because people don't refer the most talented person in the room.",
+   {
+    "bold": "They refer the person they know will actually show up."
+   },
+   "Thank you."
+  ]
+ },
+ {
+  "id": "n39",
+  "number": 39,
+  "title": "The Mere Exposure Effect",
+  "date": "2026-12-03",
+  "context": "The real psychology behind why Visibility comes first in VCP — familiarity alone builds trust.",
+  "group": "weekly",
+  "body": [
+   "Good morning, everyone.",
+   "I want to tell you about one of the strangest, most reliable findings in all of psychology, and it has a name that sounds almost too simple: the mere exposure effect.",
+   "Here's what researchers found, going all the way back to the 1960s, and confirmed again and again since: the more we're simply exposed to something — a face, a word, a logo — the more we tend to like it. Not because we learned anything new about it. Not because it did anything impressive. Just because we saw it, repeatedly, and it became familiar.",
+   "Here's why this matters for us, because it actually explains something we already know by instinct: why Visibility comes first in Visibility, Credibility, Profitability.",
+   "Most of us think of visibility as just step one, a box to check before the real work of building credibility starts. But the mere exposure effect says something a little different: visibility isn't just a precondition for trust. Visibility itself is quietly building trust, every single week, just by you being here.",
+   "Here's the mechanism, and it's worth understanding: our brains associate familiarity with safety. Something we've seen before is easier to process than something brand new, and our brains mistake that ease for trustworthiness. You don't have to do anything clever for this to work. You just have to keep showing up.",
+   "Here's the catch, though, and it's important: this works best alongside real substance. Showing up with nothing behind it eventually plateaus, or even grates. But showing up consistently, while you're also doing good work and building real relationships — that's the combination where simple visibility quietly compounds into trust, week after week, without you having to convince anyone of anything.",
+   "So here's what this means practically: don't underestimate the value of just being here, consistently, even on a week where you don't feel like you have an exciting update. The attendance itself is doing work you can't see.",
+   {
+    "cta": [
+     "So here's your challenge this week: think about the moments you were tempted",
+     "to skip a meeting, a 1-to-1, or a follow-up because it felt like nothing special. Show up anyway."
+    ]
+   },
+   "Because trust in this room isn't only built by the big moments.",
+   {
+    "bold": "It's built by every single ordinary week you chose to be here."
+   },
+   "Thank you."
+  ]
+ },
+ {
+  "id": "n40",
+  "number": 40,
+  "title": "Open Loops",
+  "date": "2026-12-03",
+  "context": "A curiosity-gap technique for opening your 60-second presentation with a hook instead of your title.",
+  "group": "weekly",
+  "body": [
+   "Good morning.",
+   "I want to start today with a question, and I'm not going to answer it right away.",
+   "(pause)",
+   "Notice what just happened. Some part of your brain is now waiting for the answer. That small itch of “wait, what is it?” — that's not an accident. That's a real, studied psychological effect called the curiosity gap, and it's one of the most useful tools we're not using in our sixty-second presentations.",
+   "Here's the theory behind it: curiosity is driven by a gap between what we know and what we want to know. The bigger that gap feels, and the more it feels closeable, the harder our brain works to close it. Writers and speakers call the technique an “open loop” — you open a question in people's minds, and you deliberately don't close it immediately.",
+   "Here's how most of our sixty-second presentations actually work right now: we tell people what we do, right at the start. “I'm a financial planner.” Loop closed before it ever opened. There's nothing left to wonder about, so there's nothing pulling anyone's attention forward.",
+   "Here's the alternative. Open with the gap first: “Last month, one of my clients found out they were paying for a type of insurance they didn't actually need, for twelve years.” Notice — you haven't said what you do yet. You've opened a loop. People are already wondering what happened, who you are, how you found it. Then, and only then, you close it: “I'm a financial planner, and this is exactly the kind of thing I find in almost every review.”",
+   "The structure is simple: open the gap, hold it for just a sentence or two, then close it clearly. Never leave a loop open at the very end — that just feels unfinished and loses trust. But opening one at the start pulls people in instead of pushing information at them.",
+   {
+    "cta": [
+     "So here's your challenge this week: rewrite the opening line of your",
+     "sixty-second presentation as a question or an unresolved moment, not your title."
+    ]
+   },
+   "Because the version of your pitch that tells people everything immediately gets politely heard.",
+   {
+    "bold": "The version that makes them wonder gets actually listened to."
+   },
+   "Thank you."
+  ]
+ },
+ {
+  "id": "n41",
+  "number": 41,
+  "title": "Bring Someone Else's Business Card to the Party",
+  "date": "2026-12-03",
+  "context": "A low-key holiday Givers Gain habit: keeping a fellow member in mind at purely social gatherings.",
+  "group": "weekly",
+  "body": [
+   "Good morning, everyone.",
+   "'Tis the season for holiday parties, family gatherings, and a dozen social events where networking is the last thing on anyone's mind. And honestly, that's exactly the point I want to make today.",
+   "Here's a habit I want you to try this holiday season: at your next purely social gathering — a neighborhood party, a family get-together, your kid's school event — bring, mentally or literally, one other BNI member's business card instead of just your own.",
+   "Here's why this works so well specifically at this time of year. Nobody's guard is up. Nobody expects to be sold to at a holiday party, which means when a genuine need comes up in conversation — somebody mentions their roof is leaking, or their accountant just retired — you're not “networking.” You're just being a helpful person who happens to know somebody great.",
+   "And here's the part that makes this a true Givers Gain move: you're not promoting yourself at all. You're thinking about somebody else in this room, carrying their name into a room they're not even in.",
+   "Think about how different that feels from a normal referral. You're not waiting for your own moment to pitch. You're just quietly paying attention, all season, for a chance to say, “Actually, I know someone who handles exactly that,” about somebody else.",
+   "Here's the simple version of this habit: before each holiday event this month, pick one fellow BNI member and hold them loosely in mind — their specialty, their ideal referral — the way you'd remember to bring a gift for someone. Not pushy, not forced. Just available if the moment comes up naturally, the way it often does once people relax at a holiday party.",
+   {
+    "cta": [
+     "So here's your challenge this week: before your next holiday gathering,",
+     "pick one person from this room, and go in ready to think of them if the moment comes up."
+    ]
+   },
+   "Because the best referral of the season might not come from a 1-to-1 or a meeting.",
+   {
+    "bold": "It might come from a party where you weren't even thinking about yourself."
+   },
+   "Thank you."
+  ]
+ },
+ {
+  "id": "n42",
+  "number": 42,
+  "title": "One Ask Beats Five",
+  "date": "2026-12-10",
+  "context": "Decision-fatigue/choice-overload research (the jam study), applied to simplifying your weekly ask.",
+  "group": "weekly",
+  "body": [
+   "Good morning, everyone.",
+   "I want to ask you to think about the last time you walked into a store with twenty-four flavors of something, and walked out having bought nothing.",
+   "There's a famous piece of consumer research behind that exact feeling. Researchers set up a table with jam samples — in one version, twenty-four flavors; in another, just six. More people stopped to look at the giant display. But here's the twist: when it came to actually buying, the smaller table with six flavors sold far more jam than the giant one. Researchers call this decision fatigue, or choice overload — when we're given too many options, our brain doesn't get more excited. It gets tired, and it often just … doesn't decide at all.",
+   "Here's why I think this matters for our sixty-second presentations.",
+   "A lot of us, especially when we're excited or nervous, try to pack in everything at once. “I do mortgages, refinances, home equity lines, reverse mortgages, and investment property loans — so keep me in mind for all of that.” That's five asks in one breath. And based on this research, five asks isn't five times more likely to land. It's closer to zero asks landing, because nobody's brain can hold onto all five long enough to act on any of them.",
+   "Here's the fix, and it's almost uncomfortably simple: pick one. Just one specific thing to ask for this week. Not because the other four don't matter — they do. But because one clear ask is something the room can actually carry out the door and act on, where five create exactly the kind of overload that makes people do nothing at all.",
+   "Think about the members whose asks actually stick with you. I'd bet it's not the ones who listed everything they do. It's the ones who asked for one very specific thing, this week, and nothing else.",
+   {
+    "cta": [
+     "So here's your challenge this week: next time you present, resist the urge",
+     "to cover everything. Pick the single most important ask for this week, and say only that."
+    ]
+   },
+   "Because a room given five choices usually picks none.",
+   {
+    "bold": "A room given one clear ask knows exactly what to do with it."
+   },
+   "Thank you."
+  ]
+ },
+ {
+  "id": "n43",
+  "number": 43,
+  "title": "The Ben Franklin Effect",
+  "date": "2026-12-10",
+  "context": "Why asking someone for a small favor builds a relationship faster than only giving to them.",
+  "group": "weekly",
+  "body": [
+   "Good morning.",
+   "I want to tell you about something Benjamin Franklin apparently figured out two hundred years before psychologists had a name for it.",
+   "Franklin had a political rival who didn't like him. Instead of doing him a favor to win him over, Franklin did something that seems backwards: he asked the rival for a favor — to borrow a rare book from his library. The rival said yes. And afterward, according to Franklin, that man became one of his most loyal supporters.",
+   "Psychologists eventually studied this and confirmed the pattern, now called the Ben Franklin effect: doing someone a favor for us tends to make them like us more, not less. The theory is that our brains don't like contradictions. If I just did something nice for somebody I don't particularly like, my brain quietly resolves that tension by deciding I must like them after all, since why else would I have helped them?",
+   "Here's why this matters in this room, because most of us only operate in one direction with new or stalled relationships: we try to give, give, give, hoping that eventually trust builds. And giving is good — it's the whole foundation of what we do here. But there's a second lever almost nobody uses: asking for a small favor.",
+   "Think about a relationship in this room that's gone a little stale, or a member you've never quite connected with. Instead of only looking for ways to help them, try asking them for something small and genuine — their honest opinion on a decision you're making, a quick introduction to someone in their network, five minutes of their specific expertise.",
+   "Here's what that does, according to the research: it doesn't put you in their debt. It quietly puts them a little more on your side, because they just invested something in you.",
+   {
+    "cta": [
+     "So here's your challenge this week: pick one relationship that's stalled or new,",
+     "and ask them for one small, genuine favor — something real and specific."
+    ]
+   },
+   "Because sometimes the fastest way to build a relationship isn't doing someone a favor.",
+   {
+    "bold": "It's trusting them enough to ask for one."
+   },
+   "Thank you."
+  ]
+ },
+ {
+  "id": "n44",
+  "number": 44,
+  "title": "The Serial Position Effect",
+  "date": "2026-12-10",
+  "context": "Memory research on why the first and last presentations in a lineup get remembered best.",
+  "group": "weekly",
+  "body": [
+   "Good morning, everyone.",
+   "I want to ask you something a little unusual: do you know where you fall in today's lineup of sixty-second presentations?",
+   "Here's why I'm asking. There's a well-documented finding in memory research called the serial position effect. When people hear a list of anything — words, names, presentations — they remember the first few items best, and the last few items best. Everything in the middle gets remembered far worse. Researchers have found this in experiment after experiment, across almost every kind of list you can imagine.",
+   "Think about what that means for a room full of sixty-second presentations, one after another. If you happen to go first, people remember you because you set the tone before fatigue sets in. If you go last, people remember you because you're fresh in their mind as the meeting wraps up. But if you're somewhere in the middle — and most of us usually are — you're fighting actual memory science just to be remembered at all.",
+   "Here's the good news: you can't control where you fall in the lineup, but you can control whether you fight the effect or get steamrolled by it.",
+   "If you're in the middle today, or most weeks, here's what helps: a stronger hook than usual at the very start of your sixty seconds, something that breaks the pattern of whatever came right before you. A specific name or number instead of a general statement. And a distinct, repeatable closing line, so even if people forget most of the middle of the meeting, your particular phrase is the one that survives.",
+   "Basically: if the room's memory naturally favors the edges, your job in the middle is to create your own edge — a sharp enough moment that it doesn't blur into everyone around you.",
+   {
+    "cta": [
+     "So here's your challenge this week: notice where you are in the lineup, and if",
+     "you're in the middle, deliberately sharpen your opening and closing lines."
+    ]
+   },
+   "Because the room will always remember the first and the last.",
+   {
+    "bold": "The middle only gets remembered by the ones who make themselves impossible to blur."
+   },
+   "Thank you."
+  ]
+ },
+ {
+  "id": "n45",
+  "number": 45,
+  "title": "The Labeling Effect",
+  "date": "2026-12-17",
+  "context": "Identity-based persuasion: calling someone a “Connector” shifts behavior more than thanking an action.",
+  "group": "weekly",
+  "body": [
+   "Good morning, everyone.",
+   "I want to try something on you, and I want you to notice how it feels. I'm going to describe some of you as “the Connectors of this room” — the ones who are always thinking about who else should meet who, even when it's not their own referral on the line.",
+   "Notice that. Did something in you want to live up to that, even a little?",
+   "There's real research behind that reaction. It's called the labeling effect, and the finding, across several studies, is surprisingly consistent: when you label somebody with an identity — not a behavior, an identity — they tend to shift their actual behavior to match it. Researchers tested this with something as simple as calling people “a voter” instead of “someone who votes.” Same meaning, same plans, same intention. But the people labeled with the identity actually voted at meaningfully higher rates than the people just described by the behavior.",
+   "Here's why this matters in this room. We talk a lot about what to do — ask for referrals, follow up, give first. But identity is a shortcut around all of that. If I believe I am a Connector, a Giver, someone who thinks of others first — I don't need a checklist to remind me to act that way. It's just who I already think I am.",
+   "So here's what I want you to try, in both directions, starting today.",
+   "For yourself: stop thinking of Givers Gain as a rule you're following, and start thinking of yourself as a Giver — not an action, an identity. “I am someone who gives first” sits differently in your head than “I should remember to give first.”",
+   "And for others in this room: when you see somebody do something generous — make an introduction, follow up thoughtfully, bring a visitor — tell them, specifically, using the identity, not just the action. “You're a real Connector.” Not “thanks for the intro.” The identity label sticks longer than a thank-you does.",
+   {
+    "cta": [
+     "So here's your challenge this week: find one person doing something generous",
+     "in this room, and label them for it, out loud, using an identity, not just a thank-you."
+    ]
+   },
+   "Because the label we attach to somebody doesn't just describe who they are.",
+   {
+    "bold": "It quietly shapes who they become."
+   },
+   "Thank you."
+  ]
+ },
+ {
+  "id": "n46",
+  "number": 46,
+  "title": "The Fresh Start Effect",
+  "date": "2026-12-17",
+  "context": "The behavioral-economics finding behind New Year's resolutions, applied to a one-referral-a-week goal.",
+  "group": "weekly",
+  "body": [
+   "Good morning.",
+   "I want to ask you something a little skeptical: why does January 1st feel different from December 31st? Nothing actually changes overnight. The calendar flips, and somehow we all feel like a different person is allowed to start now.",
+   "Researchers actually studied this, and it's a real, measurable phenomenon called the fresh start effect. People are significantly more likely to pursue a new goal right after a meaningful date — a new year, a birthday, a Monday — than on an ordinary day in the middle of an ordinary week. The date itself does nothing. But our brains use it as a line between “old me” and “new me,” and that line makes starting something feel psychologically easier.",
+   "Here's why I think we should use this on purpose, instead of just noticing it happens to us. A lot of New Year's resolutions fail because they're huge and vague — “get more referrals,” “network better.” Vague goals don't survive contact with a normal week.",
+   "So here's the specific habit I want to propose, timed exactly for this fresh-start moment: one referral a week. Not “more referrals.” One. Every week, starting in January, you commit to giving at least one referral, however small, to somebody in this room.",
+   "Here's why that specific number works. It's small enough that missing it occasionally doesn't wreck the whole goal. It's concrete enough that you'll actually know, each week, whether you did it or not. And it's exactly the kind of goal that researchers find sticks best when it's tied to a fresh start — specific, trackable, and announced out loud instead of just privately intended.",
+   "So here's what I want you to do before you leave today: decide, right now, that your one goal for this fresh start is one referral a week. Write it down. Tell your 1-to-1 partner. Use the fresh-start moment while it's actually working in your favor.",
+   {
+    "cta": [
+     "So here's your challenge this week: commit out loud to one referral a week",
+     "for the new year, starting now, not waiting for January 1st to feel ready."
+    ]
+   },
+   "Because the fresh start effect doesn't wait for the perfect moment.",
+   {
+    "bold": "It's working on you right now, if you use it."
+   },
+   "Thank you."
+  ]
+ },
+ {
+  "id": "n47",
+  "number": 47,
+  "title": "Reactance",
+  "date": "2026-12-17",
+  "context": "Why “you have to” backfires, and how reframing the same ask as a choice gets more follow-through.",
+  "group": "weekly",
+  "body": [
+   "Good morning, everyone.",
+   "I want you to think about the last time somebody told you that you had to do something, and notice what happened in your chest. For most of us, even if we were already planning to do it, some small part of us immediately wanted to push back.",
+   "There's a name for that reaction: psychological reactance. The theory is simple but powerful — when people feel like their freedom to choose is being taken away, they resist, even against things they'd otherwise be happy to do. The resistance isn't really about the thing itself. It's about the feeling of being told, instead of asked.",
+   "Here's why this matters for how we talk to each other in this room. A lot of our language, with good intentions, leans on obligation: “You need to follow up on your referrals.” “You have to bring a visitor this month.” All true, all reasonable — and all phrased in a way that can quietly trigger resistance instead of motivation.",
+   "Here's the alternative, and it's a small shift in language with a real effect: frame the same ask as a choice, not a requirement. Instead of “you have to follow up,” try “you get to be the person who actually follows through, if you want to stand out.” Instead of “bring a visitor,” try “here's an opportunity, if you're looking for one, to bring somebody who'd genuinely benefit from this room.”",
+   "Notice — the actual behavior you're hoping for hasn't changed at all. What's changed is whether the other person feels like they're choosing it, or being cornered into it. And reactance theory says that difference changes whether people actually follow through, or quietly resist, even when they privately agree with you.",
+   "This applies to how we talk to prospective members too. “You have to join” pushes people away. “Here's what this room could do for you, if it's a fit” lets them choose their way in.",
+   {
+    "cta": [
+     "So here's your challenge this week: notice one place where you'd normally",
+     "say “you have to,” and rephrase it as a genuine choice instead."
+    ]
+   },
+   "Because people rarely resist a good opportunity.",
+   {
+    "bold": "They resist being told they have no choice but to take it."
+   },
+   "Thank you."
+  ]
+ }
+]

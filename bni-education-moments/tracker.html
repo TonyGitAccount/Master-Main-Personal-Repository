@@ -1,0 +1,399 @@
+<title>BNI Topic Tracker</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="A checklist tracking which BNI Education Moment scripts Tony has actually presented at his chapter, out of 47 scripts written since September 2026. Each row shows a title, a one-line description, the date it was written, and (for the 12 most recent) the full read-aloud script to expand and double-check. A three-way choice per row marks it Presented, Not presented, or Unsure, saved automatically and visible next time the page opens. Looks like a plain task-tracking list or review checklist, grouped by original samples vs. weekly-agent output, with a search box and a progress count at the top.">
+<style>
+:root {
+  --bg: #f7f8f9;
+  --surface: #ffffff;
+  --border: #e2e5e9;
+  --fg: #1a1f26;
+  --fg-dim: #5b6472;
+  --accent: #1f4e79;
+  --accent-fg: #ffffff;
+  --yes: #1f7a4d;
+  --yes-bg: #e7f5ed;
+  --no: #8a8f98;
+  --no-bg: #eef0f2;
+  --unsure: #b5750a;
+  --unsure-bg: #fbf0dd;
+  --radius: 10px;
+  --font-display: "Space Grotesk", Inter, system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #15181c;
+    --surface: #1d2126;
+    --border: #2b3036;
+    --fg: #e8eaed;
+    --fg-dim: #9aa2ad;
+    --accent: #6ea8d8;
+    --accent-fg: #0e1216;
+    --yes: #5fcf8f;
+    --yes-bg: #173224;
+    --no: #7b828c;
+    --no-bg: #24272b;
+    --unsure: #e0ab54;
+    --unsure-bg: #35290f;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #15181c;
+  --surface: #1d2126;
+  --border: #2b3036;
+  --fg: #e8eaed;
+  --fg-dim: #9aa2ad;
+  --accent: #6ea8d8;
+  --accent-fg: #0e1216;
+  --yes: #5fcf8f;
+  --yes-bg: #173224;
+  --no: #7b828c;
+  --no-bg: #24272b;
+  --unsure: #e0ab54;
+  --unsure-bg: #35290f;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body);
+  line-height: 1.45;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 60px;
+}
+h1, h2 { font-family: var(--font-display); text-wrap: balance; margin: 0; }
+
+.wrap { max-width: 760px; margin: 0 auto; }
+
+header { margin-bottom: 20px; }
+header h1 { font-size: 1.6rem; color: var(--fg); }
+header p { color: var(--fg-dim); margin: 6px 0 0; font-size: 0.92rem; }
+
+.stats {
+  display: flex; gap: 10px; flex-wrap: wrap;
+  margin: 18px 0;
+}
+.stat {
+  flex: 1; min-width: 110px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+}
+.stat .num { font-family: var(--font-display); font-size: 1.5rem; font-variant-numeric: tabular-nums; }
+.stat .lbl { font-size: 0.75rem; color: var(--fg-dim); text-transform: uppercase; letter-spacing: 0.04em; }
+
+.controls {
+  display: flex; gap: 10px; margin-bottom: 18px; flex-wrap: wrap;
+}
+.controls input[type="search"] {
+  flex: 1; min-width: 160px;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--fg);
+  font-size: 0.95rem;
+}
+.controls select {
+  padding: 9px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--fg);
+  font-size: 0.9rem;
+}
+
+.group-label {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--fg-dim);
+  margin: 26px 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border);
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  margin-bottom: 10px;
+}
+.card-top {
+  display: flex; gap: 10px; justify-content: space-between; align-items: flex-start;
+}
+.card-main { min-width: 0; flex: 1; }
+.card-num { color: var(--fg-dim); font-size: 0.8rem; font-variant-numeric: tabular-nums; }
+.card-title { font-weight: 600; font-size: 1rem; margin: 2px 0 4px; }
+.card-date { color: var(--fg-dim); font-size: 0.8rem; }
+.card-context { color: var(--fg-dim); font-size: 0.9rem; margin-top: 6px; }
+
+.radios {
+  display: flex; gap: 6px; flex-shrink: 0;
+}
+.radio-pill {
+  display: inline-flex; align-items: center; gap: 4px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-size: 0.78rem;
+  cursor: pointer;
+  background: var(--surface);
+  color: var(--fg-dim);
+  white-space: nowrap;
+}
+.radio-pill input { margin: 0; accent-color: var(--accent); }
+.radio-pill.active-yes { background: var(--yes-bg); color: var(--yes); border-color: var(--yes); }
+.radio-pill.active-no { background: var(--no-bg); color: var(--no); border-color: var(--no); }
+.radio-pill.active-unsure { background: var(--unsure-bg); color: var(--unsure); border-color: var(--unsure); }
+
+.script-toggle {
+  margin-top: 10px;
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--accent);
+  border-radius: 7px;
+  padding: 6px 10px;
+  font-size: 0.82rem;
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+.script-toggle:hover { background: var(--bg); }
+.no-script-note {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  color: var(--fg-dim);
+  font-style: italic;
+}
+
+.script-body {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border);
+  font-size: 0.92rem;
+}
+.script-body p { margin: 0 0 10px; }
+.script-body p.cta {
+  background: var(--bg);
+  border-left: 3px solid var(--accent);
+  padding: 8px 10px;
+  font-weight: 600;
+}
+.script-body p.bold { font-weight: 700; }
+
+.hidden-row { display: none !important; }
+
+footer.note {
+  margin-top: 30px;
+  font-size: 0.8rem;
+  color: var(--fg-dim);
+  text-align: center;
+}
+</style>
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap">
+
+<div class="wrap">
+  <header>
+    <h1>BNI Education Moment — Topic Tracker</h1>
+    <p>47 scripts written since September 2026. Mark which ones you've actually presented at the chapter — your choices save automatically.</p>
+  </header>
+
+  <div class="stats" id="stats">
+    <div class="stat"><div class="num" id="stat-yes">0</div><div class="lbl">Presented</div></div>
+    <div class="stat"><div class="num" id="stat-no">0</div><div class="lbl">Not presented</div></div>
+    <div class="stat"><div class="num" id="stat-unsure">0</div><div class="lbl">Unsure</div></div>
+    <div class="stat"><div class="num" id="stat-left">47</div><div class="lbl">Unreviewed</div></div>
+  </div>
+
+  <div class="controls">
+    <input type="search" id="search" placeholder="Search titles or descriptions…" autocomplete="off">
+    <select id="filter">
+      <option value="all">Show all</option>
+      <option value="unreviewed">Unreviewed only</option>
+      <option value="yes">Presented only</option>
+      <option value="has-script">Has full script</option>
+    </select>
+  </div>
+
+  <div id="list"></div>
+
+  <footer class="note" id="loadnote">Loading…</footer>
+</div>
+
+<script>
+let ROWS = [];
+let statusMap = {}; // id -> "yes"|"no"|"unsure"
+let db = null;
+
+function escapeHtml(s) {
+  const d = document.createElement("div");
+  d.textContent = s;
+  return d.innerHTML;
+}
+
+function renderScriptBody(body) {
+  return body.map(item => {
+    if (typeof item === "string") return `<p>${escapeHtml(item)}</p>`;
+    if (item.bold) return `<p class="bold">${escapeHtml(item.bold)}</p>`;
+    if (item.cta) return item.cta.map(line => `<p class="cta">${escapeHtml(line)}</p>`).join("");
+    return "";
+  }).join("");
+}
+
+function pillClass(id, val) {
+  const current = statusMap[id];
+  if (current !== val) return "radio-pill";
+  if (val === "yes") return "radio-pill active-yes";
+  if (val === "no") return "radio-pill active-no";
+  return "radio-pill active-unsure";
+}
+
+function cardHtml(row) {
+  const checked = statusMap[row.id] || "";
+  const pills = ["yes", "no", "unsure"].map(val => {
+    const label = val === "yes" ? "Yes" : val === "no" ? "No" : "Unsure";
+    return `<label class="${pillClass(row.id, val)}" data-id="${row.id}" data-val="${val}">
+      <input type="radio" name="status-${row.id}" value="${val}" ${checked === val ? "checked" : ""}>${label}
+    </label>`;
+  }).join("");
+
+  const scriptSection = row.body
+    ? `<button class="script-toggle" data-id="${row.id}" type="button">View full script</button>
+       <div class="script-body" id="script-${row.id}" hidden>${renderScriptBody(row.body)}</div>`
+    : `<div class="no-script-note">Full script text not recoverable in this session \u2014 check the .docx you saved from this week.</div>`;
+
+  return `<div class="card" data-id="${row.id}" data-title="${escapeHtml(row.title.toLowerCase())}" data-context="${escapeHtml(row.context.toLowerCase())}" data-haveScript="${row.body ? "1" : "0"}">
+    <div class="card-top">
+      <div class="card-main">
+        <div class="card-num">#${row.number}</div>
+        <div class="card-title">${escapeHtml(row.title)}</div>
+        <div class="card-date">${escapeHtml(row.date)}</div>
+        <div class="card-context">${escapeHtml(row.context)}</div>
+      </div>
+      <div class="radios">${pills}</div>
+    </div>
+    ${scriptSection}
+  </div>`;
+}
+
+function render() {
+  const list = document.getElementById("list");
+  const groups = [
+    { key: "original", label: "Your original samples" },
+    { key: "weekly", label: "Weekly agent output" },
+  ];
+  let html = "";
+  for (const g of groups) {
+    const rows = ROWS.filter(r => r.group === g.key);
+    if (!rows.length) continue;
+    html += `<div class="group-label">${g.label}</div>`;
+    html += rows.map(cardHtml).join("");
+  }
+  list.innerHTML = html;
+  attachHandlers();
+  applyFilter();
+  updateStats();
+}
+
+function updateStats() {
+  let yes = 0, no = 0, unsure = 0;
+  for (const r of ROWS) {
+    const s = statusMap[r.id];
+    if (s === "yes") yes++;
+    else if (s === "no") no++;
+    else if (s === "unsure") unsure++;
+  }
+  document.getElementById("stat-yes").textContent = yes;
+  document.getElementById("stat-no").textContent = no;
+  document.getElementById("stat-unsure").textContent = unsure;
+  document.getElementById("stat-left").textContent = ROWS.length - yes - no - unsure;
+}
+
+function attachHandlers() {
+  document.querySelectorAll(".radio-pill").forEach(label => {
+    label.addEventListener("click", async () => {
+      const id = label.dataset.id;
+      const val = label.dataset.val;
+      statusMap[id] = val;
+      render();
+      if (db) {
+        try {
+          await db.doc("topics/" + id).set({ status: val, updatedAt: Date.now() });
+        } catch (e) { /* ignore write failure, keep local state */ }
+      }
+    });
+  });
+  document.querySelectorAll(".script-toggle").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const id = btn.dataset.id;
+      const el = document.getElementById("script-" + id);
+      el.hidden = !el.hidden;
+      btn.textContent = el.hidden ? "View full script" : "Hide script";
+    });
+  });
+}
+
+function applyFilter() {
+  const q = document.getElementById("search").value.trim().toLowerCase();
+  const mode = document.getElementById("filter").value;
+  document.querySelectorAll(".card").forEach(card => {
+    const id = card.dataset.id;
+    const matchesSearch = !q || card.dataset.title.includes(q) || card.dataset.context.includes(q);
+    let matchesMode = true;
+    if (mode === "unreviewed") matchesMode = !statusMap[id];
+    else if (mode === "yes") matchesMode = statusMap[id] === "yes";
+    else if (mode === "has-script") matchesMode = card.dataset.havescript === "1";
+    card.classList.toggle("hidden-row", !(matchesSearch && matchesMode));
+  });
+  document.querySelectorAll(".group-label").forEach(label => {
+    let el = label.nextElementSibling;
+    let anyVisible = false;
+    while (el && el.classList.contains("card")) {
+      if (!el.classList.contains("hidden-row")) anyVisible = true;
+      el = el.nextElementSibling;
+    }
+    label.classList.toggle("hidden-row", !anyVisible);
+  });
+}
+
+document.getElementById("search").addEventListener("input", applyFilter);
+document.getElementById("filter").addEventListener("change", applyFilter);
+
+async function init() {
+  const res = await fetch("tracker-data.json");
+  ROWS = await res.json();
+  render();
+
+  try {
+    db = await claude.use("db");
+  } catch (e) { db = null; }
+
+  const note = document.getElementById("loadnote");
+  if (db) {
+    try {
+      const snap = await db.collection("topics").get();
+      for (const doc of snap.docs) {
+        if (doc.exists) statusMap[doc.id] = doc.data().status;
+      }
+      render();
+      note.textContent = "Your marks are saved automatically and will be here next time.";
+    } catch (e) {
+      note.textContent = "Couldn't load saved marks \u2014 changes this visit may not be saved.";
+    }
+  } else {
+    note.textContent = "Sign in to claude.ai to have your marks saved between visits.";
+  }
+}
+init();
+</script>

@@ -1,0 +1,29 @@
+{
+  "dateLabel": "Friday, Month DD, YYYY",
+  "outputName": "BNI_Education_Moment_Options_YYYY-MM-DD.docx",
+  "options": [
+    {
+      "title": "Option 1: <Title>",
+      "meta": "Read time: ~2.5 minutes  \u00b7  Theme: <one line>  \u00b7  Best for: <one line>",
+      "body": [
+        "Good morning, everyone.",
+        "Opening line or question.",
+        "More script paragraphs, each one a plain string in this array.",
+        { "cta": ["So here's your challenge this week: first line of the challenge,", "second line of the challenge."] },
+        "A closing line before the bolded final line.",
+        { "bold": "The bolded final punchline." },
+        "Thank you."
+      ]
+    },
+    {
+      "title": "Option 2: <Title>",
+      "meta": "Read time: ~2 minutes  \u00b7  Theme: <one line>  \u00b7  Best for: <one line>",
+      "body": ["..."]
+    },
+    {
+      "title": "Option 3: <Title>",
+      "meta": "Read time: ~2.5 minutes  \u00b7  Theme: <one line>  \u00b7  Best for: <one line>",
+      "body": ["..."]
+    }
+  ]
+}
